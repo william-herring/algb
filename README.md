@@ -1,2 +1,2 @@
 # algb
-A modern algorithm generating utility for the Rubik's Cube
+```algb``` is a Golang-implemented CLI for finding Rubik's Cube algorithms
